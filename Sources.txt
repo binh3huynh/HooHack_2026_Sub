@@ -1,0 +1,10 @@
+Sources:
+COMPLETE Unity Multiplayer Tutorial (Netcode for Game Objects)
+https://www.youtube.com/watch?v=3yuBOB3VrCk
+
+How to use Unity Relay, Multiplayer through FIREWALL! (Unity Gaming Services)
+https://www.youtube.com/watch?v=msPNJ2cxWfw
+
+Prompts to ChatGPT and Claude for code and write ups.
+
+Models from the Synty Store.
